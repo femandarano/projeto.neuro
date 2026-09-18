@@ -1,0 +1,172 @@
+* {
+    margin: 0;  /* para tirar margens que vem automaticamente do navegador*/
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family:Arial,sans-serif;
+}
+
+.hero {
+    height:75vh;
+    background-color:beige;
+    background-image:url("cerebro.beige.jpg");
+    background-repeat:no-repeat;
+    background-size:90% auto;
+    background-position:center 55%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+nav { /*a barra de navegação*/
+   
+    display:flex; /* para deixar os elementos em linha */
+    justify-content:space-evenly;/* para deixar os elementos com espaçamento igual entre eles */
+    background-color: #4b292f;
+    height: 190px;
+    font-family:"trebuchet ms", sans-serif;
+    font-weight:400;
+}
+
+
+
+
+
+
+h1 {
+    transform:translateY(310%);
+    font-size:50px;
+    color:#2a1c16;
+    text-shadow:1px 1px 1px rgba(0, 0, 0,0.25);
+
+}
+
+nav a {
+    font-size: 22px;
+    color:#eee9e2;
+    text-decoration:none;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color:#c89b5b;
+}
+    
+
+#brain, #ai, #focus, #ux { /*quando dois elementos compartilham do mesmo estilo,podemos colocar os seletores juntos separados por virgula*/
+    min-height: 500px;
+    padding: 80px;
+}
+
+#brain {
+    background-color:#f1e8dd;
+}
+
+#ai {
+    background-color:#e4ddd5;
+}
+
+#focus {
+    background-color:#f4faf5;
+}
+
+#ux {
+    background-color:#dee3e5;
+}
+
+#contact  {
+    background-color: #e8dfdf;
+    min-height: 500px;
+    padding: 80px;
+    
+}
+
+#brain h2, #ai h2, #focus h2, #ux h2 {
+    font-size: 40px;
+    margin-bottom: 20px;/*para dar espaçamento entre o título e o parágrafo."Crie espaçodepois do h2*/
+}
+
+#brain h3, #ai h3, #focus h3, #ux h3 {
+    margin-top: 40px;/*para dar espaçamento entre o título e o parágrafo.Crie espaço antes do h3"*/
+    font-size: 24px;
+}
+
+#brain p, #ai p, #focus p, #ux p {
+    font-size: 20px;
+}
+
+#contact form {
+    margin-top: 40px;
+    display: flex;
+    flex-direction:column;
+}
+
+#contact form,
+#contact textarea {
+    width: 500px;
+}
+
+#contact textarea {
+    height: 150px;
+}
+
+
+
+#contact button {
+    margin-top: 25px;
+    width: 120px;
+    padding: 12px;/*o botao ganha mais area para apertar*/
+    background-color: #4b292f;/*mesma cor da barrainicial lá em cima*/
+    color:#d6c5b5; /*mesma cor da letra da barra denavegação*/
+    border: none;
+    border-radius: 6px;/*deixar as arestas mais arredondadas*/
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    
+}
+
+#contact button:active { /*para dar aquela sensação que o botão"send" é pressionado quando clicamos*/
+    transform: scale(0.95);
+}
+
+#contact label {
+    margin-top: 20px;
+}
+
+@media ( max-width: 600px) {
+    nav { 
+        height: auto;
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 30px;
+        transform:translateY(30px);
+        text-align: center;
+
+    }
+
+    #brain, #ai, #focus, #ux, #contact {
+        padding: 30px;
+    }
+
+    #brain p, #ai p, #focus p, #ux p, #contact p {
+        font-size:18px;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+    
+    #contact input,
+    #contact textarea {
+        width:100%;
+        max-width: 100%;
+    }
+
+}
+
+
