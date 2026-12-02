@@ -1,4 +1,4 @@
-* {
+ * {
     margin: 0;  /* para tirar margens que vem automaticamente do navegador*/
     padding: 0;
     box-sizing:border-box;
@@ -9,23 +9,30 @@ body {
 }
 
 .hero {
-    height:75vh;
+    
+    min-height: 420px;
     background-color:beige;
     background-image:url("cerebro.beige.jpg");
     background-repeat:no-repeat;
-    background-size:90% auto;
-    background-position:center 55%;
+    background-size:75% auto;
+    background-position:center 25%;
     display:flex;
+    flex-direction:column;
     align-items:center;
-    justify-content:center;
+    justify-content:flex-end;
+    padding: 24px;
+    gap: 16px;
 }
 
 nav { /*a barra de navegação*/
    
     display:flex; /* para deixar os elementos em linha */
+    flex-wrap: wrap; /* permite quebrar linha em telas menores */
     justify-content:space-evenly;/* para deixar os elementos com espaçamento igual entre eles */
+    align-items:center; /*para deixar os elementos centralizados verticalmente*/
     background-color: #4b292f;
-    height: 190px;
+    min-height: 70px;
+    padding: 12px 16px;
     font-family:"trebuchet ms", sans-serif;
     font-weight:400;
 }
@@ -36,9 +43,10 @@ nav { /*a barra de navegação*/
 
 
 h1 {
-    transform:translateY(310%);
-    font-size:50px;
+    
+    font-size:44px;
     color:#2a1c16;
+    text-align: center;
     text-shadow:1px 1px 1px rgba(0, 0, 0,0.25);
 
 }
@@ -85,7 +93,7 @@ nav a:hover {
 
 #brain h2, #ai h2, #focus h2, #ux h2 {
     font-size: 40px;
-    margin-bottom: 20px;/*para dar espaçamento entre o título e o parágrafo."Crie espaçodepois do h2*/
+    margin-bottom: 20px;/*para dar espaçamento entre o título e o parágrafo."Crie espaço depois do h2*/
 }
 
 #brain h3, #ai h3, #focus h3, #ux h3 {
@@ -101,17 +109,18 @@ nav a:hover {
     margin-top: 40px;
     display: flex;
     flex-direction:column;
+    max-width: 500px;
+    width: 100%;
 }
 
 #contact form,
 #contact textarea {
-    width: 500px;
+    width: 100%;
 }
 
 #contact textarea {
     height: 150px;
 }
-
 
 
 #contact button {
@@ -144,7 +153,7 @@ nav a:hover {
 
     h1 {
         font-size: 30px;
-        transform:translateY(30px);
+        
         text-align: center;
 
     }
@@ -167,6 +176,12 @@ nav a:hover {
         max-width: 100%;
     }
 
+    .hero {
+        min-height: 320px;
+        background-position: center 30%;
+        padding: 16px;
+        gap: 12px;
+    }
 }
 
 
